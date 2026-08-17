@@ -5,8 +5,8 @@ description = "A simple Streamlit app template."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "openai>=2.53.0",
-    "streamlit>=1.60.0",
+    "openai>=3.0.0",
+    "streamlit>=1.61.1",
     "tiktoken>=0.13.0",
 ]
 
